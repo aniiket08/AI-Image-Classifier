@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+transformers>=4.48,<5
+torch>=2.6,<3
+torchvision>=0.21,<1
+Pillow>=10.4,<13
+safetensors>=0.4.5
